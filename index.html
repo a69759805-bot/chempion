@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<title>Kun tartibi</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+
+  <section class="hero">
+    <div>
+      <div class="hello">Salom, chempion! 👋</div>
+      <div class="clock" id="clock">00:00:00</div>
+      <div class="date" id="date"></div>
+    </div>
+    <div class="ringwrap">
+      <svg viewBox="0 0 80 80" width="92" height="92">
+        <circle cx="40" cy="40" r="34" class="r-bg"/>
+        <circle cx="40" cy="40" r="34" class="r-fg" id="ringfg"/>
+      </svg>
+      <div class="ringtxt" id="stat">0/0</div>
+    </div>
+  </section>
+
+  <button class="pill" id="snd">🔔 Ovoz va bildirishnomani yoqish</button>
+  <div class="hint" id="sndm">Signal eshitilishi uchun bir marta bosing</div>
+
+  <section class="card">
+    <h2>Yangi ish qo‘shish</h2>
+    <input type="text" id="name" placeholder="Masalan: Dars qilish">
+    <div class="row">
+      <input type="time" id="time" value="16:00">
+      <label class="chk"><input type="checkbox" id="daily" checked><span>Har kuni takrorlansin</span></label>
+    </div>
+    <button class="main" id="add">➕ Qo‘shish</button>
+  </section>
+
+  <h2 class="ttl">Bugungi ishlarim</h2>
+  <div id="list"></div>
+
+</main>
+<script src="script.js"></script>
+</body>
+</html>
